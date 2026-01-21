@@ -38,6 +38,4 @@ public class Category {
     {
         return name;
     }
-}public class Category {
 
-}
